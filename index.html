@@ -11,9 +11,10 @@
   <meta property="og:type" content="website">
   <title>엄마랑, 마쓰야마 | 12월 3일–6일</title>
   <link rel="icon" href="assets/mikan.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=738799062ed0">
+  <link rel="stylesheet" href="style.css?v=ee7134eec053">
   <script src="widgets.js?v=32ec180fcf17" defer></script>
-  <script src="app.js?v=e5a3019add70" defer></script>
+  <script src="app.js?v=221ea70fa4c6" defer></script>
+  <script src="notes-share.js?v=72cfedd70ccf" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#itinerary">일정으로 바로 가기</a>
@@ -75,7 +76,15 @@
         <button id="tab-3" role="tab" aria-controls="day-panel" aria-selected="false" tabindex="-1" data-day="3"><span>셋째 날</span><strong>12. 5. <small>토</small></strong><em>항구·바다</em></button>
         <button id="tab-4" role="tab" aria-controls="day-panel" aria-selected="false" tabindex="-1" data-day="4"><span>마지막 날</span><strong>12. 6. <small>일</small></strong><em>조식·공항</em></button>
       </div>
-      <p id="memo-storage-info" class="memo-storage-info">일정 아래 ‘엄마의 의견!’을 눌러 메모를 남겨 보세요.</p>
+      <div class="opinion-sharing">
+        <strong>엄마의 의견, 다른 폰에서도 함께 봐요</strong>
+        <p id="memo-storage-info" class="memo-storage-info">엄마 폰에서 <b>의견 보내기</b>를 눌러 카톡으로 보내 주세요. 받은 링크를 열면 일정 아래에 의견이 나타나요. 수정한 뒤에는 다시 보내 주세요.</p>
+        <div class="opinion-actions"><button id="send-opinions" class="button primary" type="button">의견 보내기</button><button id="copy-opinions-direct" class="button outline" type="button">의견 링크 복사</button><button id="open-opinions" class="button outline" type="button">의견 파일 열기</button></div>
+        <input id="opinion-file" type="file" accept=".json,application/json" hidden>
+        <p class="opinion-help">의견은 이 폰에 저장돼요. 보낸 링크를 받은 사람은 의견 내용을 볼 수 있어요.</p>
+        <p id="opinion-status" role="status" aria-live="polite"></p>
+        <details id="opinion-inbox" hidden><summary>받은 의견 모아보기 (<span id="opinion-received-count">0</span>)</summary><div id="opinion-received-list"></div></details>
+      </div>
       <div id="day-panel" role="tabpanel" aria-labelledby="tab-1" tabindex="0"></div>
       <noscript><p>날짜별 일정을 보려면 브라우저에서 자바스크립트를 켜 주세요. 아래에서 식당과 숙소 정보도 확인할 수 있어요.</p></noscript>
       <p class="schedule-note">항공편과 공항버스 출발 시각·좌석은 보내주신 예약 화면 기준이며, 나머지 시각은 예상이에요. 한국과 일본은 시차가 없어요.</p>
@@ -112,5 +121,6 @@
 
   <nav class="bottom-nav" aria-label="주요 메뉴"><a href="#itinerary"><svg class="icon"><use href="#calendar"/></svg>날짜별 일정</a><a href="#food-spots"><svg class="icon"><use href="#food"/></svg>맛집 보기</a><a href="#stays"><svg class="icon"><use href="#bed"/></svg>숙소 보기</a></nav>
   <div id="toast" role="status" aria-live="polite"></div>
-  <dialog id="share-dialog"><h2>여행 주소 공유하기</h2><p>아래 주소를 복사해서 카카오톡으로 보내 주세요. 개인 메모는 공유되지 않아요.</p><label for="share-url">사이트 주소</label><input id="share-url" type="text" readonly><div class="dialog-actions"><button id="copy-url" class="button primary">주소 복사</button><button id="close-dialog" class="button outline">닫기</button></div></dialog>
+  <dialog id="opinion-share-dialog" aria-labelledby="opinion-share-title"><h2 id="opinion-share-title">엄마의 의견 보내기</h2><p>아래 링크를 복사해 카톡으로 보내 주세요. 받은 사람이 열면 의견을 볼 수 있어요.</p><label for="opinion-share-url">의견이 포함된 링크</label><input id="opinion-share-url" type="text" readonly><p id="opinion-copy-status" role="status"></p><div class="dialog-actions"><button id="copy-opinions" class="button primary">의견 링크 복사</button><button id="close-opinion-share" class="button outline">닫기</button></div></dialog>
+  <dialog id="share-dialog"><h2>여행 주소 공유하기</h2><p>아래 주소를 복사해서 카카오톡으로 보내 주세요. 의견도 보내려면 일정 위의 ‘의견 보내기’를 눌러 주세요.</p><label for="share-url">사이트 주소</label><input id="share-url" type="text" readonly><div class="dialog-actions"><button id="copy-url" class="button primary">주소 복사</button><button id="close-dialog" class="button outline">닫기</button></div></dialog>
 </body></html>

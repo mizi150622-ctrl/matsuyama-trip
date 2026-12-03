@@ -67,6 +67,25 @@ const sources = [
 // Keep stop IDs stable when adjusting times or descriptions so personal notes stay attached.
 const notePrefix = 'matsuyama-2026-note-v1:';
 const noteDrafts = new Map();
+window.tripNoteDrafts = noteDrafts;
+window.tripNoteLabels = Object.fromEntries(days.flatMap(day => day.stops.map(stop => [stop.id, day.date + ' · ' + stop.info[2]])));
+window.showReceivedNoteDay = id => { const day = days.find(day=>day.stops.some(stop=>stop.id===id)); if(day) renderDay(day.id); };
+window.addEventListener('opinions-updated', showReceivedOpinions);
+function showReceivedOpinions() {
+ document.querySelectorAll('[data-note-id]').forEach(field => {
+  const note = window.MatsuyamaOpinions?.latest(field.dataset.noteId);
+  const memo = field.closest('.stop-memo');
+  memo.querySelector('.received-opinion')?.remove();
+  memo.querySelector('.received-badge')?.remove();
+  if(!note) return;
+  const box=document.createElement('div');box.className='received-opinion';
+  const title=document.createElement('strong');title.textContent='받은 엄마의 의견';
+  const text=document.createElement('p');text.textContent=note.text;box.append(title,text);
+  memo.querySelector('.memo-content').prepend(box);
+  const badge=document.createElement('span');badge.className='received-badge';badge.textContent='받은 의견';memo.querySelector('summary').append(badge);
+  memo.open=true;
+ });
+}
 function readNote(id) {
  const draft = noteDrafts.get(id);
  // Preserve unsaved text if browser storage is temporarily unavailable.
@@ -85,7 +104,7 @@ function connectNotes(panel) {
    status.classList.toggle('memo-error', !note.saved);
    status.textContent = !note.saved
     ? '이 기기에 저장하지 못했어요. 닫기 전에 메모를 복사해 주세요.'
-    : note.value ? '✓ 이 기기에 저장했어요.'
+    : note.value ? '✓ 이 폰에 저장했어요. 다른 폰에 보낼 때는 의견 보내기를 눌러 주세요.'
     : edited ? '메모를 지웠어요.' : '입력하면 자동으로 저장돼요.';
   };
   const note = readNote(id);
@@ -114,6 +133,7 @@ function renderDay(id, save = true) {
  <p class="timeline-help"><span aria-hidden="true">↓</span> 시간 사이의 선이나 화살표를 누르면<br class="mobile-break"> 다음 장소까지 구글맵 길찾기가 열려요.</p>
  <div class="day-layout"><ol class="timeline">${day.stops.map(({id:stopId,info:s},index)=>`<li class="stop ${s[6]||''}">${routeLink(day.stops[index], day.stops[index+1])}<div class="stop-time">${s[0]}<small>${day.stops[index].timeLabel || (day.stops[index].fixedTime?'항공편':'예상')}</small></div><div><span class="stop-category">${s[1]}</span><h4>${s[2]}</h4>${busBooking(day.stops[index])}<p>${s[3]}</p>${s[5]?`<p class="small-note">${s[5]}</p>`:''}${s[4]?`<a class="map-button" href="${mapUrl(s[4])}" target="_blank" rel="noopener" aria-label="${s[2]} 구글지도 보기, 새 창">${icon('pin')}지도 보기</a>`:''}<details class="stop-memo"><summary class="memo-toggle"><span class="memo-arrow" aria-hidden="true">▶</span>엄마의 의견!</summary><div class="memo-content"><label class="visually-hidden" for="memo-${stopId}">${day.date} ${s[0]} ${s[2]} 엄마의 의견</label><textarea id="memo-${stopId}" data-note-id="${stopId}" rows="3" placeholder="먹고 싶은 메뉴나 기억할 일을 적어 주세요." aria-describedby="memo-storage-info memo-status-${stopId}"></textarea><p id="memo-status-${stopId}" class="memo-status" role="status" aria-live="polite"></p></div></details></div></li>`).join('')}</ol></div>`;
  connectNotes(panel);
+ showReceivedOpinions();
  showDayWeather(day);
  if(save) { try { localStorage.setItem('matsuyama-day', String(day.id)); } catch {} }
 }
