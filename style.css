@@ -39,5 +39,12 @@
 .bus-status{font-size:.78em;font-weight:600;background:#fffefa;border-radius:4px;padding:3px 7px}.bus-seat{font-size:1.35em;line-height:1.4;white-space:nowrap}.bus-type{flex-basis:100%;font-size:.82em;line-height:1.6}
 @media(max-width:760px){.bus-booking{padding:12px;gap:7px 10px}.bus-seat{font-size:1.25em}}
 
+/* Per-stop yen amounts and a day total stay readable on narrow screens. */
+.day-budget{max-width:900px;margin:0 auto 24px;padding:20px 22px;border:1px solid #c9d5c1;border-radius:9px;background:#f0f4eb;color:var(--green)}
+.day-budget h4{font-size:1.05em;margin:0 0 10px}.day-budget p{margin:6px 0;line-height:1.7}.day-budget strong{display:inline-block;margin-left:8px}.day-budget small{display:block;margin-top:10px;line-height:1.7;color:#526057}
+.stop-cost{margin-top:14px;padding:14px 16px;border:1px solid #d6ddcf;border-radius:7px;background:#fffdf7}
+.stop-cost dl{margin:0}.stop-cost dl>div{display:grid;grid-template-columns:4em minmax(0,1fr);gap:8px;padding:4px 0;font-size:.9em;line-height:1.7}.stop-cost dt{color:#526057}.stop-cost dd{margin:0;color:var(--ink);font-weight:600;overflow-wrap:anywhere}.stop-cost dd small{display:block;font-weight:400;font-size:.92em;color:#526057}.stop .cost-note{font-size:.82em;line-height:1.7;margin-top:8px}.cost-source{display:inline-flex;align-items:center;min-height:44px;font-size:.82em;text-decoration:underline;text-underline-offset:3px;color:var(--green)}
+@media(max-width:760px){.day-budget{padding:16px}.day-budget strong{display:block;margin-left:0}.stop-cost{padding:10px 12px}.stop-cost dl>div{grid-template-columns:3.5em minmax(0,1fr);gap:6px}}
+
 /* Live shared opinions preserve this browser's editable draft. */
 .received-opinion{border-left:4px solid #577452;padding:12px;background:#fffefa;margin-bottom:12px}.received-opinion p,.opinion-conflict p,#opinion-archive-list p{white-space:pre-wrap;overflow-wrap:anywhere}.received-opinion strong{font-size:.875rem;color:#38604a}.received-badge{margin-left:auto;font-size:.875rem;background:#e0ecd7;padding:3px 8px;border-radius:4px}.opinion-conflict{padding:12px;border:1px solid #b86e31;border-radius:6px;margin-bottom:12px}.opinion-conflict .button{margin:8px 8px 0 0;min-height:44px;font-size:.875rem}#opinion-archive{margin:0 0 20px;font-size:1rem}#opinion-archive[hidden]{display:none}#opinion-archive summary{min-height:48px}#opinion-archive-list article{margin:12px 0;padding:12px;background:#fffefa;border:1px solid #d4dbcb;border-radius:6px}@media(max-width:760px){.received-opinion{padding:10px}.received-badge{font-size:.8rem}}
