@@ -2,8 +2,10 @@
 from hashlib import sha256
 from pathlib import Path
 import re
+import runpy
 
 root = Path(__file__).resolve().parent.parent
+runpy.run_path(str(root / 'scripts/check-expense-privacy.py'), run_name='__main__')
 page = root / 'index.html'
 html = page.read_text()
 for asset, attribute in [('style.css', 'href'), ('widgets.js', 'src'), ('app.js', 'src'), ('notes-sync.js', 'src')]:

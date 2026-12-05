@@ -1,0 +1,10 @@
+# Private expense evidence must remain outside the public repository.
+/private/
+/upload/
+/receipt-originals/
+*Private_Ledger*
+*private-ledger*
+IMG_*.jpeg
+IMG_*.jpg
+IMG_*.png
+__pycache__/

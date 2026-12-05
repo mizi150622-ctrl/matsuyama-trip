@@ -1,0 +1,601 @@
+{
+  "version": 2,
+  "visibility": "public",
+  "days": [
+    {
+      "date": "2026-12-05",
+      "currency": "JPY",
+      "items": [
+        {
+          "id": "exp-21049df98257",
+          "category": "식비·간식",
+          "item": "산토리 천연수 2L",
+          "quantity": "1병",
+          "amount": 141
+        },
+        {
+          "id": "exp-a2d6dea260c8",
+          "category": "식비·간식",
+          "item": "스타미나 가라아게 정식",
+          "quantity": "1인분",
+          "amount": 1000
+        },
+        {
+          "id": "exp-2c5cddc21fdc",
+          "category": "식비·간식",
+          "item": "월별 媛 코스",
+          "quantity": "2명",
+          "amount": 8580
+        },
+        {
+          "id": "exp-3eb2364d0035",
+          "category": "식비·간식",
+          "item": "조생귤(早生みかん)",
+          "quantity": "1건",
+          "amount": 300
+        },
+        {
+          "id": "exp-6f4e6c88b990",
+          "category": "식비·간식",
+          "item": "조생귤(早生みかん)",
+          "quantity": "1건",
+          "amount": 300
+        },
+        {
+          "id": "exp-575f28898fff",
+          "category": "식비·간식",
+          "item": "치킨난반 정식",
+          "quantity": "1인분",
+          "amount": 1100
+        },
+        {
+          "id": "exp-91762a559cad",
+          "category": "식비·간식",
+          "item": "쿠라콘 시오콘부 47g",
+          "quantity": "2봉",
+          "amount": 798
+        },
+        {
+          "id": "exp-8d94f84c069d",
+          "category": "쇼핑·생활용품",
+          "item": "SHIN EHIME × MOKU 콜라보 타월 · 네이비",
+          "quantity": "2장",
+          "amount": 2920
+        },
+        {
+          "id": "exp-df495e1fe594",
+          "category": "쇼핑·생활용품",
+          "item": "SHIN EHIME × MOKU 콜라보 타월 · 만다린",
+          "quantity": "1장",
+          "amount": 1460
+        },
+        {
+          "id": "exp-89ffa5254c12",
+          "category": "쇼핑·생활용품",
+          "item": "고릴라가 신는 호카론",
+          "quantity": "3개",
+          "amount": 6000
+        },
+        {
+          "id": "exp-a9e2ad069812",
+          "category": "쇼핑·생활용품",
+          "item": "귤 무늬 손수건 · 화이트",
+          "quantity": "1장",
+          "amount": 990
+        },
+        {
+          "id": "exp-93f2fd6e4f58",
+          "category": "쇼핑·생활용품",
+          "item": "금목서 향 바디 로션",
+          "quantity": "1개",
+          "amount": 120
+        },
+        {
+          "id": "exp-69a4efc9d264",
+          "category": "쇼핑·생활용품",
+          "item": "기모 복대 팬츠",
+          "quantity": "1점",
+          "amount": 1419
+        },
+        {
+          "id": "exp-806b26c7c9d6",
+          "category": "쇼핑·생활용품",
+          "item": "네이처콩크 약용 풋케어 로션",
+          "quantity": "1개",
+          "amount": 900
+        },
+        {
+          "id": "exp-5ffa11d29fb6",
+          "category": "쇼핑·생활용품",
+          "item": "노도누루 취침용 보습 마스크",
+          "quantity": "1팩",
+          "amount": 399
+        },
+        {
+          "id": "exp-3737629db383",
+          "category": "쇼핑·생활용품",
+          "item": "노트",
+          "quantity": "미표기",
+          "amount": 319
+        },
+        {
+          "id": "exp-0f7aa3e6736f",
+          "category": "쇼핑·생활용품",
+          "item": "노트",
+          "quantity": "미표기",
+          "amount": 660
+        },
+        {
+          "id": "exp-458cfb399b03",
+          "category": "쇼핑·생활용품",
+          "item": "도브 코코넛 스크럽",
+          "quantity": "1개",
+          "amount": 1580
+        },
+        {
+          "id": "exp-4a09ce1120d9",
+          "category": "쇼핑·생활용품",
+          "item": "마스킹 테이프",
+          "quantity": "미표기",
+          "amount": 209
+        },
+        {
+          "id": "exp-2d437f299e77",
+          "category": "쇼핑·생활용품",
+          "item": "바쿠칸토 입욕제 소다 스쿼시",
+          "quantity": "1개",
+          "amount": 260
+        },
+        {
+          "id": "exp-bcec96e8383f",
+          "category": "쇼핑·생활용품",
+          "item": "바쿠칸토 입욕제 핫 진저",
+          "quantity": "1개",
+          "amount": 260
+        },
+        {
+          "id": "exp-d12794c47e40",
+          "category": "쇼핑·생활용품",
+          "item": "발열 복대 팬츠",
+          "quantity": "1점",
+          "amount": 1419
+        },
+        {
+          "id": "exp-d9755ec8b562",
+          "category": "쇼핑·생활용품",
+          "item": "벨루어 리브 복대 팬츠",
+          "quantity": "1점",
+          "amount": 1419
+        },
+        {
+          "id": "exp-9bd103a0c2bd",
+          "category": "쇼핑·생활용품",
+          "item": "부드러운 샴푸 브러시",
+          "quantity": "1개",
+          "amount": 500
+        },
+        {
+          "id": "exp-4087cad9b971",
+          "category": "쇼핑·생활용품",
+          "item": "사무용품",
+          "quantity": "미표기",
+          "amount": 440
+        },
+        {
+          "id": "exp-3edce54d5ebd",
+          "category": "쇼핑·생활용품",
+          "item": "사무용품",
+          "quantity": "미표기",
+          "amount": 506
+        },
+        {
+          "id": "exp-7dd5d782cc84",
+          "category": "쇼핑·생활용품",
+          "item": "사무용품",
+          "quantity": "미표기",
+          "amount": 671
+        },
+        {
+          "id": "exp-022edfde692a",
+          "category": "쇼핑·생활용품",
+          "item": "사무용품",
+          "quantity": "미표기",
+          "amount": 825
+        },
+        {
+          "id": "exp-e625e678e13f",
+          "category": "쇼핑·생활용품",
+          "item": "사이스트 위장약",
+          "quantity": "1점",
+          "amount": 1078
+        },
+        {
+          "id": "exp-b381122b3f13",
+          "category": "쇼핑·생활용품",
+          "item": "소비세 10%",
+          "quantity": "—",
+          "amount": 1756
+        },
+        {
+          "id": "exp-adf36d7114d8",
+          "category": "쇼핑·생활용품",
+          "item": "소비세 8%",
+          "quantity": "—",
+          "amount": 60
+        },
+        {
+          "id": "exp-5b9c3754ecae",
+          "category": "쇼핑·생활용품",
+          "item": "아즈키노치카라 눈 찜질팩",
+          "quantity": "1개",
+          "amount": 848
+        },
+        {
+          "id": "exp-b1bd9ef460c8",
+          "category": "쇼핑·생활용품",
+          "item": "압박 하이삭스",
+          "quantity": "1켤레",
+          "amount": 473
+        },
+        {
+          "id": "exp-ee7f6e7aa719",
+          "category": "쇼핑·생활용품",
+          "item": "압박 하이삭스",
+          "quantity": "1켤레",
+          "amount": 473
+        },
+        {
+          "id": "exp-f837323935dc",
+          "category": "쇼핑·생활용품",
+          "item": "양말",
+          "quantity": "1점",
+          "amount": 869
+        },
+        {
+          "id": "exp-bc3c98a929b6",
+          "category": "쇼핑·생활용품",
+          "item": "양말 3점 묶음 할인",
+          "quantity": "1건",
+          "amount": -231
+        },
+        {
+          "id": "exp-baeefbee8986",
+          "category": "쇼핑·생활용품",
+          "item": "에브리유 발바닥 각질 관리 제품",
+          "quantity": "2개",
+          "amount": 1000
+        },
+        {
+          "id": "exp-d05c815d6ab5",
+          "category": "쇼핑·생활용품",
+          "item": "에키캬베 코와 A 45ml",
+          "quantity": "2병",
+          "amount": 776
+        },
+        {
+          "id": "exp-ab990ecaa297",
+          "category": "쇼핑·생활용품",
+          "item": "엘리에르 마스크 소형 30매",
+          "quantity": "1팩",
+          "amount": 999
+        },
+        {
+          "id": "exp-4a23c4ccb0ca",
+          "category": "쇼핑·생활용품",
+          "item": "이요칸 보습 핸드크림",
+          "quantity": "1개",
+          "amount": 770
+        },
+        {
+          "id": "exp-3b9851199eed",
+          "category": "쇼핑·생활용품",
+          "item": "일본의 명탕 입욕제",
+          "quantity": "1개",
+          "amount": 648
+        },
+        {
+          "id": "exp-df4bf556b88c",
+          "category": "쇼핑·생활용품",
+          "item": "입구가 편한 하이삭스",
+          "quantity": "2켤레",
+          "amount": 946
+        },
+        {
+          "id": "exp-1cf67c858707",
+          "category": "쇼핑·생활용품",
+          "item": "잡화",
+          "quantity": "미표기",
+          "amount": 660
+        },
+        {
+          "id": "exp-b282707d4f8b",
+          "category": "쇼핑·생활용품",
+          "item": "정전기 방지 스타일링 브러시",
+          "quantity": "1개",
+          "amount": 1080
+        },
+        {
+          "id": "exp-4596bd09620b",
+          "category": "쇼핑·생활용품",
+          "item": "카베진 코와 α 플러스 18정",
+          "quantity": "1개",
+          "amount": 599
+        },
+        {
+          "id": "exp-62cd9717f488",
+          "category": "쇼핑·생활용품",
+          "item": "캐시미어 혼방 보온 상의",
+          "quantity": "1점",
+          "amount": 1749
+        },
+        {
+          "id": "exp-d685586d14a4",
+          "category": "쇼핑·생활용품",
+          "item": "코이스루 오시리 힙케어 비누",
+          "quantity": "2개",
+          "amount": 1198
+        },
+        {
+          "id": "exp-6ec2308a6409",
+          "category": "쇼핑·생활용품",
+          "item": "쿠폰 5% 할인",
+          "quantity": "1건",
+          "amount": -965
+        },
+        {
+          "id": "exp-59723ebdb0a3",
+          "category": "쇼핑·생활용품",
+          "item": "큐렐 입욕제 본품",
+          "quantity": "1개",
+          "amount": 1100
+        },
+        {
+          "id": "exp-9fd92652fd68",
+          "category": "쇼핑·생활용품",
+          "item": "편지지·봉투",
+          "quantity": "미표기",
+          "amount": 308
+        },
+        {
+          "id": "exp-c33ba05cabfd",
+          "category": "쇼핑·생활용품",
+          "item": "편지지·봉투",
+          "quantity": "미표기",
+          "amount": 385
+        },
+        {
+          "id": "exp-2d571ee366f2",
+          "category": "쇼핑·생활용품",
+          "item": "편지지·봉투",
+          "quantity": "미표기",
+          "amount": 462
+        },
+        {
+          "id": "exp-e24af05f7115",
+          "category": "쇼핑·생활용품",
+          "item": "프리미엄 손톱깎이 101",
+          "quantity": "1개",
+          "amount": 1200
+        },
+        {
+          "id": "exp-b7f00ff94998",
+          "category": "쇼핑·생활용품",
+          "item": "형광펜",
+          "quantity": "2개",
+          "amount": 396
+        },
+        {
+          "id": "exp-d6c43cb003d0",
+          "category": "쇼핑·생활용품",
+          "item": "힙케어 비누 2개 묶음 할인",
+          "quantity": "1건",
+          "amount": -198
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "JPY",
+      "items": [
+        {
+          "id": "exp-a01ba171331a",
+          "category": "숙박",
+          "item": "숙박료 · 1박",
+          "quantity": "1박",
+          "amount": 58260
+        },
+        {
+          "id": "exp-e25009011a1c",
+          "category": "숙박",
+          "item": "숙박료 · 2박",
+          "quantity": "2박",
+          "amount": 53580
+        },
+        {
+          "id": "exp-1655925fc3c2",
+          "category": "식비·간식",
+          "item": "가루비 감자칩 소금맛",
+          "quantity": "1봉",
+          "amount": 192
+        },
+        {
+          "id": "exp-2cca425d0c07",
+          "category": "식비·간식",
+          "item": "과일",
+          "quantity": "1건",
+          "amount": 480
+        },
+        {
+          "id": "exp-3c69db5bd92d",
+          "category": "식비·간식",
+          "item": "귤 주스 + 젤라토",
+          "quantity": "1건 · 합산",
+          "amount": 1300
+        },
+        {
+          "id": "exp-9e50593631d3",
+          "category": "식비·간식",
+          "item": "글리코 GABA 비터 초콜릿 51g",
+          "quantity": "1봉",
+          "amount": 314
+        },
+        {
+          "id": "exp-f16bff73da15",
+          "category": "식비·간식",
+          "item": "나베야키 우동",
+          "quantity": "2그릇",
+          "amount": 2160
+        },
+        {
+          "id": "exp-ff9414d63e87",
+          "category": "식비·간식",
+          "item": "닛신 야키소바 컵면",
+          "quantity": "1개",
+          "amount": 321
+        },
+        {
+          "id": "exp-6b54c956f40b",
+          "category": "식비·간식",
+          "item": "라떼 + 카푸치노",
+          "quantity": "2잔 · 각 1잔",
+          "amount": 1400
+        },
+        {
+          "id": "exp-44f76fc182aa",
+          "category": "식비·간식",
+          "item": "마쓰야마 도미솥밥 정식",
+          "quantity": "1인분",
+          "amount": 2600
+        },
+        {
+          "id": "exp-d3fd1a28786f",
+          "category": "식비·간식",
+          "item": "맛탕·귤 젤리 소비세",
+          "quantity": "—",
+          "amount": 29
+        },
+        {
+          "id": "exp-3572da87140e",
+          "category": "식비·간식",
+          "item": "메이지 온주귤 과즙 젤리",
+          "quantity": "1봉",
+          "amount": 152
+        },
+        {
+          "id": "exp-4291af1916a2",
+          "category": "식비·간식",
+          "item": "모치푸요 생크림",
+          "quantity": "1개",
+          "amount": 127
+        },
+        {
+          "id": "exp-49f86b402d1d",
+          "category": "식비·간식",
+          "item": "바삭한 고구마 맛탕",
+          "quantity": "1개",
+          "amount": 218
+        },
+        {
+          "id": "exp-9db288fcda8b",
+          "category": "식비·간식",
+          "item": "산토리 천연수 2L",
+          "quantity": "1병",
+          "amount": 141
+        },
+        {
+          "id": "exp-8a4e0a5e24cf",
+          "category": "식비·간식",
+          "item": "식품",
+          "quantity": "1건",
+          "amount": 216
+        },
+        {
+          "id": "exp-d1636d2606d9",
+          "category": "식비·간식",
+          "item": "아이스노미 포도·머스캣",
+          "quantity": "1봉",
+          "amount": 184
+        },
+        {
+          "id": "exp-8ab1219dcd18",
+          "category": "식비·간식",
+          "item": "에히메 귤 롤케이크",
+          "quantity": "1개",
+          "amount": 277
+        },
+        {
+          "id": "exp-36e3cbe51455",
+          "category": "식비·간식",
+          "item": "오하요 저지 우유 푸딩",
+          "quantity": "1개",
+          "amount": 221
+        },
+        {
+          "id": "exp-b45339dc7cca",
+          "category": "식비·간식",
+          "item": "우와지마 도미밥 정식",
+          "quantity": "1인분",
+          "amount": 2400
+        },
+        {
+          "id": "exp-e4503336bff3",
+          "category": "식비·간식",
+          "item": "이나리 세트",
+          "quantity": "1세트",
+          "amount": 350
+        },
+        {
+          "id": "exp-fb0a51da57fe",
+          "category": "식비·간식",
+          "item": "타코야키 6알",
+          "quantity": "1팩 · 6알",
+          "amount": 648
+        },
+        {
+          "id": "exp-39fe5428d001",
+          "category": "쇼핑·생활용품",
+          "item": "사우나 모자",
+          "quantity": "3개",
+          "amount": 13200
+        },
+        {
+          "id": "exp-ab1e9ce60c03",
+          "category": "쇼핑·생활용품",
+          "item": "에키캬베 코와 A 45ml",
+          "quantity": "1병",
+          "amount": 388
+        },
+        {
+          "id": "exp-6d264fccdd80",
+          "category": "쇼핑·생활용품",
+          "item": "하프 손수건",
+          "quantity": "1개",
+          "amount": 880
+        },
+        {
+          "id": "exp-1d5c5cd7f5a6",
+          "category": "관광",
+          "item": "언덕 위의 구름 박물관",
+          "quantity": "2명",
+          "amount": 1000
+        }
+      ]
+    }
+  ],
+  "wonPayments": [
+    {
+      "id": "exp-bd80577060f2",
+      "item": "항공요금 + 보험료",
+      "quantity": "1건 · 합산",
+      "amount": 924790,
+      "currency": "KRW"
+    }
+  ],
+  "refunds": [
+    {
+      "date": "2026-12-05",
+      "amountYen": 1816,
+      "status": "unconfirmed"
+    }
+  ]
+}
