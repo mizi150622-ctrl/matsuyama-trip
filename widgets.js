@@ -118,6 +118,24 @@ function updateConversion() {
  output.textContent = exchangeRate ? `약 ${wonFormat.format(amount * exchangeRate.rate)}원` : '환율을 불러오면 바로 계산돼요.';
 }
 
+function updateExpenseTotals() {
+ const section = document.getElementById('expenses');
+ if (!section || !validExchangeRate(exchangeRate)) return;
+ const sumAmounts = (root, attribute) => [...root.querySelectorAll(`[${attribute}]`)]
+  .reduce((sum, row) => sum + Number(row.getAttribute(attribute)), 0);
+ // KRW payments are already in won. Only each day's JPY subtotal is converted.
+ let totalWon = sumAmounts(section, 'data-amount-won');
+ section.querySelectorAll('[data-expense-date]').forEach(table => {
+  const totalYen = sumAmounts(table, 'data-amount-yen');
+  const convertedWon = Math.round(totalYen * exchangeRate.rate);
+  table.querySelector('[data-expense-day-yen]').textContent = '¥' + wonFormat.format(totalYen);
+  table.querySelector('[data-expense-day-won]').textContent = `약 ${wonFormat.format(convertedWon)}원`;
+  totalWon += convertedWon;
+ });
+ section.querySelector('[data-expense-grand-total]').textContent = `약 ${wonFormat.format(totalWon)}원`;
+ document.getElementById('expense-fx-note').textContent = `환산 기준: ${exchangeRate.date.replaceAll('-','.')} · 1엔 ≈ ${exchangeRate.rate.toLocaleString('ko-KR',{maximumFractionDigits:4})}원 · 원 단위 반올림 · 환전·카드 수수료 제외`;
+}
+
 function paintExchangeRate(saved = false) {
  const status = document.getElementById('exchange-status');
  const formatted = exchangeRate.rate.toLocaleString('ko-KR',{maximumFractionDigits:4});
@@ -127,6 +145,7 @@ function paintExchangeRate(saved = false) {
   status.textContent += ` · ${checked} 확인`;
  }
  updateConversion();
+ updateExpenseTotals();
 }
 
 function currentExchangeSlot(now = Date.now()) {
