@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <title>엄마랑, 마쓰야마 | 12월 3일–6일</title>
   <link rel="icon" href="assets/mikan.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=e90a773a4d1b">
+  <link rel="stylesheet" href="style.css?v=72175b42bcb4">
   <script src="widgets.js?v=32ec180fcf17" defer></script>
   <script src="notes-sync.js?v=9d0db9824dbd" defer></script>
   <script src="app.js?v=418bc90c1965" defer></script>
@@ -25,6 +25,7 @@
     <symbol id="bed" viewBox="0 0 24 24"><path d="M3 20V8m18 12V8M3 17h18M4 13h16M5 13V5h14v8M7 9h4v4m2-4h4v4"/></symbol>
     <symbol id="food" viewBox="0 0 24 24"><path d="M5 3v7c0 3 6 3 6 0V3M8 3v18m10 0V3c-4 2-4 9 0 9"/></symbol>
     <symbol id="share" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M5 13v8h14v-8"/></symbol>
+    <symbol id="receipt" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-4 2-4-2-3 2V3Zm3 5h8M8 12h8M8 16h4"/></symbol>
   </defs></svg>
 
   <header class="site-header">
@@ -97,6 +98,11 @@
       </div>
     </section>
 
+    <section id="expenses" class="section wrapper expenses-section" aria-labelledby="expenses-heading" tabindex="-1">
+      <h2 id="expenses-heading">여행 정산</h2>
+      <p>과거 정산 세부 기록은 개인정보 보호를 위해 공개 이력에서 삭제했습니다.</p>
+    </section>
+
     <section class="alternatives wrapper" aria-labelledby="alternative-heading"><p class="eyebrow">A LITTLE DETOUR</p><h2 id="alternative-heading">마음이 끌리면, 다른 풍경도</h2><p>아래 코스는 선택 사항이에요. 기본 일정에 더하기보다 서로 바꿔요.</p>
       <details><summary><span><b>시모나다역·후타미 해안</b><small>셋째 날 바다 코스 대신</small></span><span class="expand-mark" aria-hidden="true">+</span></summary><div class="detail-content"><p>바다를 바라보는 역 벤치가 유명해요. JR 마쓰야마역 → 이요카미나다역 → 후타미 해안·점심 → 시모나다역 → 시내 순서로 다녀와요.</p><p>JR 마쓰야마역에서 시모나다역까지 열차로 약 50분. 왕복 열차 시각을 먼저 정해야 해요. <b>이 코스를 고르면 미쓰하마·바이신지 일정은 빼요.</b></p><a class="button outline map-link" data-place="下灘駅 愛媛県伊予市" target="_blank" rel="noopener">시모나다역 지도 <svg class="icon"><use href="#pin"/></svg></a></div></details>
       <details><summary><span><b>이시테지 사찰</b><small>도고에 더 머무는 일정으로 바꿀 때</small></span><span class="expand-mark" aria-hidden="true">+</span></summary><div class="detail-content"><p>오래된 문과 삼층탑을 볼 수 있는 시코쿠 순례 사찰이에요. 사찰 구경을 좋아하면 둘째 날 오전 시내 일정을 줄이고 도고에 더 머무는 코스로 바꿔요.</p><a class="button outline map-link" data-place="石手寺 松山市石手2-9-21" target="_blank" rel="noopener">이시테지 지도 <svg class="icon"><use href="#pin"/></svg></a></div></details>
@@ -112,7 +118,7 @@
 
   <footer class="site-footer"><div class="wrapper"><div class="footer-heading"><span>엄마랑, 마쓰야마 <span aria-hidden="true">🍊</span></span><a href="#top">맨 위로 ↑</a></div><p>2026년 12월 3일–6일 · 우리 둘의 여행 안내</p><p class="small">공항버스는 발권 완료된 정보예요. 그 밖의 추천 일정·식당은 예약 완료를 뜻하지 않아요. 영업시간·휴무는 방문 전에 다시 확인해요.<br>공항버스 예약 정보 반영: 2026년 11월 25일 · 사진은 장소 소개용으로 실제 방문 시의 풍경과 다를 수 있어요.</p><details class="sources"><summary>관광·식당 정보와 사진 출처 보기</summary><div id="sources-list"></div></details></div></footer>
 
-  <nav class="bottom-nav" aria-label="주요 메뉴"><a href="#itinerary"><svg class="icon"><use href="#calendar"/></svg>날짜별 일정</a><a href="#food-spots"><svg class="icon"><use href="#food"/></svg>맛집 보기</a><a href="#stays"><svg class="icon"><use href="#bed"/></svg>숙소 보기</a></nav>
+  <nav class="bottom-nav" aria-label="주요 메뉴"><a href="#itinerary" aria-label="날짜별 일정 보기"><svg class="icon"><use href="#calendar"/></svg>일정</a><a href="#food-spots"><svg class="icon"><use href="#food"/></svg>맛집</a><a href="#stays"><svg class="icon"><use href="#bed"/></svg>숙소</a><a href="#expenses" aria-label="정산 보기"><svg class="icon" aria-hidden="true"><use href="#receipt"/></svg>정산</a></nav>
   <div id="toast" role="status" aria-live="polite"></div>
   <dialog id="share-dialog"><h2>여행 주소 공유하기</h2><p>아래 주소를 복사해서 카카오톡으로 보내 주세요. 이 주소는 일정만 공유해요. 의견을 함께 보려면 처음 받은 전용 연결 링크를 사용해 주세요.</p><label for="share-url">사이트 주소</label><input id="share-url" type="text" readonly><div class="dialog-actions"><button id="copy-url" class="button primary">주소 복사</button><button id="close-dialog" class="button outline">닫기</button></div></dialog>
 </body></html>
