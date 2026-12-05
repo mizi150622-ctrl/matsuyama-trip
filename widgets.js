@@ -4,7 +4,7 @@
 const weatherRegions = {
  1: {name:'도고온천 주변', latitude:33.851, longitude:132.786},
  2: {name:'마쓰야마성·오카이도', latitude:33.845, longitude:132.766},
- 3: {name:'미쓰하마·바이신지 해안', latitude:33.873, longitude:132.718},
+ 3: {name:'오카이도·니반초·호텔 주변', latitude:33.839, longitude:132.769},
  4: {name:'오카이도·시내', latitude:33.839, longitude:132.769}
 };
 const weatherRequests = new Map();
